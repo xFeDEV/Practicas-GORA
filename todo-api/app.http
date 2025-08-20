@@ -1,0 +1,27 @@
+### Crear una nueva tarea
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{
+  "title": "Aprender NestJS",
+  "description": "Completar el Módulo 1"
+}
+
+### Obtener todas las tareas
+GET http://localhost:3000/tasks
+
+### Obtener una tarea específica (cambiar el ID después de crear una)
+GET http://localhost:3000/tasks/REPLACE_WITH_ACTUAL_ID
+
+### Actualizar una tarea (cambiar el ID después de crear una)
+PATCH http://localhost:3000/tasks/REPLACE_WITH_ACTUAL_ID
+Content-Type: application/json
+
+{
+  "title": "Aprender NestJS - Actualizado",
+  "description": "Completar el Módulo 1 y 2",
+  "completed": true
+}
+
+### Eliminar una tarea (cambiar el ID después de crear una)
+DELETE http://localhost:3000/tasks/REPLACE_WITH_ACTUAL_ID
